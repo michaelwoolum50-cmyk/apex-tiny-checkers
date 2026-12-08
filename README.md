@@ -9,4 +9,4 @@ A deterministic, pure-Python 3.13 stdlib checkers engine for the [Tiny Checkers]
 ## Architecture
 
 - **SWAR-NNUE Evaluation (`H=12`, 4-phase dual perspective):** Int8-quantized accumulator packed into a single Python integer with incremental updates, precomputed 16-bit `array('h')` pairwise quadratic-ReLU lookup tables, and 4 piece-count phase heads trained on 409k self-play, house-play, and endgame tablebase positions.
-- **36-Bit Bitboard PVS Search:** Side-unified `(U, T)` bitboard representation, depth-preferred transposition table (`QTT=26`, no repetition hallucination), reverse futility pruning, capture-safe futility pruning, killer and history move ordering, conservative LMR, zero-TT quiescence search, and deterministic per-game node-budget pacing.
+- **36-Bit Bitboard PVS Search:** Side-unified `(U, T)` bitboard representation, depth-preferred transposition table (`QTT=26`), depth-0 blocked-position detection, adaptive handicap-aware RFP/FP margins, flat history/killer ordering, conservative LMR, unrolled LUT evaluation, persistent HTTP/1.1 keep-alive transport, and deterministic front-loaded node-budget pacing.
